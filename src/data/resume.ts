@@ -50,7 +50,7 @@ export const resume = {
     },
   ],
   summary: [
-    "Salesforce AI Forward Deployed Engineer at Neocol, embedding directly with enterprise customers to build production-grade Agentforce and Data Cloud solutions. Certified across the Salesforce platform (Architect, Consultant, and Developer tracks) and Anthropic's Claude.",
+    "Salesforce AI Forward Deployed Engineer at Neocol, embedding directly with enterprise customers to build production-grade Agentforce and Data 360 solutions. Certified across the Salesforce platform (Architect, Consultant, and Developer tracks) and Anthropic's Claude.",
     "Passionate about AI beyond the day job, always tinkering with new agent frameworks and side projects to keep up with where the technology is heading. That curiosity is what pulled me from traditional Salesforce development into building AI-native solutions on the platform.",
   ],
   experience: [
@@ -82,7 +82,7 @@ export const resume = {
           description:
             "Built the Service Contract Agent, letting sellers find service contracts through natural language: by expiration, product, serial number, or territory.",
           inProduction: true,
-          tech: ["Agentforce", "Prompt Builder", "Service Cloud", "Apex", "Flow"],
+          tech: ["Agentforce", "Data 360", "Prompt Builder", "Service Cloud", "Apex", "Flow"],
         },
         {
           name: "NetHealth",
@@ -90,7 +90,7 @@ export const resume = {
           start: "2026",
           end: "2026",
           description:
-            "Built a custom partner site with an Agentforce agent, backed by a custom Data Cloud (Data 360) integration to handle the use case's complexity.",
+            "Built a custom partner site with an Agentforce agent, backed by a custom Data 360 integration to handle the use case's complexity.",
           inProduction: true,
           tech: ["Agentforce", "Data 360", "Experience Cloud", "LWC", "Apex"],
         },
@@ -100,7 +100,7 @@ export const resume = {
           start: "2026",
           end: "2026",
           description:
-            "Built an account research agent with Agentforce and Data Cloud that briefs sales reps ahead of sales calls.",
+            "Built an account research agent with Agentforce and Data 360 that briefs sales reps ahead of sales calls.",
           inProduction: true,
           tech: ["Agentforce", "Data 360", "Prompt Builder", "Sales Cloud"],
         },
@@ -112,7 +112,7 @@ export const resume = {
           description:
             "Built an opportunity digest agent that summarizes sales reps' opportunities and posts a weekly digest to Slack.",
           inProduction: true,
-          tech: ["Agentforce", "Prompt Builder", "Slack", "Flow", "Sales Cloud"],
+          tech: ["Agentforce", "Prompt Builder", "Salesforce for Slack", "Scheduled Flow", "Sales Cloud"],
         },
         {
           name: "Tricentis",
@@ -123,6 +123,15 @@ export const resume = {
             "Built a knowledge agent for the experience site using messaging sessions, Agentforce, and Data 360.",
           inProduction: true,
           tech: ["Agentforce", "Data 360", "Messaging for In-App and Web", "Experience Cloud", "Knowledge"],
+        },
+        {
+          name: "Recurmend (internal)",
+          domain: "recurmend.com",
+          start: "2025",
+          end: "2025",
+          description:
+            "Internal product combining a Next.js web app with a Salesforce backend, implementing Revenue Cloud and Dynamic Revenue Orchestrator (DRO) to orchestrate order fulfillment.",
+          tech: ["Next.js", "Auth.js", "TypeScript", "Revenue Cloud", "Dynamic Revenue Orchestrator", "Apex"],
         },
       ],
     },
@@ -144,7 +153,7 @@ export const resume = {
           description:
             "Owned the claims health solution end-to-end, from architecture to go-live: design, development, QA, DevOps, and client communication.",
           inProduction: true,
-          tech: ["Health Cloud", "OmniStudio", "Apex", "LWC", "Integration Procedures"],
+          tech: ["Health Cloud", "OmniStudio", "Apex", "LWC", "Integration Procedures", "Copado"],
         },
         {
           name: "Blue Shield of California",
