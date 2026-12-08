@@ -75,9 +75,15 @@ const faviconForDomain = (domain: string) =>
 									<div class="project-body">
 										<div class="project-heading">
 											<h4>{project.name}</h4>
+											{project.inProduction && <span class="prod-badge">In production</span>}
 											<span class="entry-dates">{project.start} – {project.end}</span>
 										</div>
 										<p class="project-description">{project.description}</p>
+										{project.tech && project.tech.length > 0 && (
+											<ul class="tech-list" aria-label="Technologies">
+												{project.tech.map((t) => <li>{t}</li>)}
+											</ul>
+										)}
 									</div>
 								</div>
 							))}
