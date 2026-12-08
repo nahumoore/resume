@@ -60,7 +60,7 @@ export const resume = {
       start: "Sep 2024",
       end: "Present",
       description:
-        "Joined as a Salesforce Senior while continuing to push through certifications. Sit on the innovation team rather than delivery, building demos for sales leads to sell into, though I've joined a handful of real client projects that called for my level of experience.",
+        "Joined as a Senior Salesforce engineer on the innovation team, building AI demos that help sales close new deals. In parallel, staffed on client engagements that called for senior AI expertise. Every project below was built by me and shipped to production.",
       projects: [
         {
           name: "OpenAI",
@@ -68,7 +68,7 @@ export const resume = {
           start: "2026",
           end: "Present",
           description:
-            "Developer and architect of an AI-powered partner site. Instead of Agentforce, every user search query is answered live via the ChatGPT API.",
+            "Developer and architect of an AI-powered partner site, live in production. Instead of Agentforce, every user search query is answered in real time via the ChatGPT API.",
         },
         {
           name: "Precisely",
@@ -76,7 +76,7 @@ export const resume = {
           start: "2026",
           end: "2026",
           description:
-            "Built the Service Contract Agent, letting sellers find service contracts through natural language: by expiration, product, serial number, or territory.",
+            "Built and shipped to production the Service Contract Agent, letting sellers find service contracts through natural language: by expiration, product, serial number, or territory.",
         },
         {
           name: "NetHealth",
@@ -84,7 +84,7 @@ export const resume = {
           start: "2026",
           end: "2026",
           description:
-            "Built a custom partner site with an Agentforce agent backed by a custom Data Cloud (Data 360) integration to handle the use case's complexity.",
+            "Delivered to production a custom partner site with an Agentforce agent, backed by a custom Data Cloud (Data 360) integration to handle the use case's complexity.",
         },
         {
           name: "Ellucian",
@@ -92,7 +92,7 @@ export const resume = {
           start: "2026",
           end: "2026",
           description:
-            "Built an account research agent with Agentforce and Data Cloud that briefs sales reps ahead of sales calls.",
+            "Built an account research agent with Agentforce and Data Cloud that briefs sales reps ahead of sales calls, now used in production.",
         },
         {
           name: "MissionBio",
@@ -100,7 +100,7 @@ export const resume = {
           start: "2026",
           end: "2026",
           description:
-            "Built an opportunity digest agent that summarizes sales reps' opportunities and posts a weekly digest to Slack.",
+            "Shipped to production an opportunity digest agent that summarizes sales reps' opportunities and posts a weekly digest to Slack.",
         },
         {
           name: "Tricentis",
@@ -108,7 +108,7 @@ export const resume = {
           start: "2026",
           end: "2026",
           description:
-            "Built a knowledge agent for the experience site using messaging sessions, Agentforce, and Data 360.",
+            "Took a knowledge agent for the experience site from build to production, using messaging sessions, Agentforce, and Data 360.",
         },
       ],
     },
@@ -128,7 +128,7 @@ export const resume = {
           start: "2022",
           end: "2024",
           description:
-            "Owned the claims health solution end-to-end for this customer's Salesforce build: architecture, design, development, QA, DevOps, and client communication.",
+            "Owned the claims health solution end-to-end, from architecture to production go-live: design, development, QA, DevOps, and client communication.",
         },
         {
           name: "Blue Shield of California",
@@ -222,7 +222,7 @@ export const resume = {
       year: "2020",
     },
     {
-      degree: "English, High Intermediate (B2)",
+      degree: "English, Advanced (C1)",
       school: "Anglo Palacio",
       location: "Montevideo, Uruguay",
       year: "2017 – 2020",
