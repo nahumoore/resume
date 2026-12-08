@@ -4,6 +4,7 @@ export interface ProjectEntry {
   start: string;
   end: string;
   description: string;
+  tech?: string[];
 }
 
 export interface ExperienceEntry {
@@ -48,7 +49,7 @@ export const resume = {
     },
   ],
   summary: [
-    "Salesforce AI Forward Deployed Engineer at Neocol, embedding directly with enterprise customers to build production-grade Agentforce and Data Cloud solutions. Certified across the Salesforce platform (Architect, Consultant, and Developer tracks) and Anthropic's Claude.",
+    "Salesforce AI Forward Deployed Engineer at Neocol, embedding directly with enterprise customers to build production-grade Agentforce and Data 360 solutions. Certified across the Salesforce platform (Architect, Consultant, and Developer tracks) and Anthropic's Claude.",
     "Passionate about AI beyond the day job, always tinkering with new agent frameworks and side projects to keep up with where the technology is heading. That curiosity is what pulled me from traditional Salesforce development into building AI-native solutions on the platform.",
   ],
   experience: [
@@ -60,7 +61,7 @@ export const resume = {
       start: "Sep 2024",
       end: "Present",
       description:
-        "Joined as a Salesforce Senior while continuing to push through certifications. Sit on the innovation team rather than delivery, building demos for sales leads to sell into, though I've joined a handful of real client projects that called for my level of experience.",
+        "Joined as a Senior Salesforce engineer on the innovation team, building AI demos that help sales close new deals. In parallel, staffed on the client engagements below, which called for senior AI expertise. All of them were delivered to production.",
       projects: [
         {
           name: "OpenAI",
@@ -68,7 +69,8 @@ export const resume = {
           start: "2026",
           end: "Present",
           description:
-            "Developer and architect of an AI-powered partner site. Instead of Agentforce, every user search query is answered live via the ChatGPT API.",
+            "Developer and architect of an AI-powered partner site. Instead of Agentforce, every user search query is answered in real time via the OpenAI API.",
+          tech: ["Experience Cloud", "OpenAI API", "Codex", "Apex", "LWC", "Named Credentials"],
         },
         {
           name: "Precisely",
@@ -77,6 +79,7 @@ export const resume = {
           end: "2026",
           description:
             "Built the Service Contract Agent, letting sellers find service contracts through natural language: by expiration, product, serial number, or territory.",
+          tech: ["Agentforce", "Data 360", "Prompt Builder", "Service Cloud", "Apex", "Flow"],
         },
         {
           name: "NetHealth",
@@ -84,7 +87,8 @@ export const resume = {
           start: "2026",
           end: "2026",
           description:
-            "Built a custom partner site with an Agentforce agent backed by a custom Data Cloud (Data 360) integration to handle the use case's complexity.",
+            "Built a custom partner site with an Agentforce agent, backed by a custom Data 360 integration to handle the use case's complexity.",
+          tech: ["Agentforce", "Data 360", "Experience Cloud", "LWC", "Apex"],
         },
         {
           name: "Ellucian",
@@ -92,7 +96,8 @@ export const resume = {
           start: "2026",
           end: "2026",
           description:
-            "Built an account research agent with Agentforce and Data Cloud that briefs sales reps ahead of sales calls.",
+            "Built an account research agent with Agentforce and Data 360 that briefs sales reps ahead of sales calls.",
+          tech: ["Agentforce", "Data 360", "Prompt Builder", "Sales Cloud"],
         },
         {
           name: "MissionBio",
@@ -101,6 +106,7 @@ export const resume = {
           end: "2026",
           description:
             "Built an opportunity digest agent that summarizes sales reps' opportunities and posts a weekly digest to Slack.",
+          tech: ["Agentforce", "Prompt Builder", "Salesforce for Slack", "Scheduled Flow", "Sales Cloud"],
         },
         {
           name: "Tricentis",
@@ -109,6 +115,16 @@ export const resume = {
           end: "2026",
           description:
             "Built a knowledge agent for the experience site using messaging sessions, Agentforce, and Data 360.",
+          tech: ["Agentforce", "Data 360", "Messaging for In-App and Web", "Experience Cloud", "Knowledge"],
+        },
+        {
+          name: "Recurmend (internal)",
+          domain: "recurmend.com",
+          start: "2025",
+          end: "2025",
+          description:
+            "Internal product combining a Next.js web app with a Salesforce backend, implementing Revenue Cloud and Dynamic Revenue Orchestrator (DRO) to orchestrate order fulfillment.",
+          tech: ["Next.js", "Auth.js", "TypeScript", "Revenue Cloud", "Dynamic Revenue Orchestrator", "Apex"],
         },
       ],
     },
@@ -128,7 +144,8 @@ export const resume = {
           start: "2022",
           end: "2024",
           description:
-            "Owned the claims health solution end-to-end for this customer's Salesforce build: architecture, design, development, QA, DevOps, and client communication.",
+            "Owned the claims health solution end-to-end, from architecture to production go-live: design, development, QA, DevOps, and client communication.",
+          tech: ["Health Cloud", "OmniStudio", "Apex", "LWC", "Integration Procedures", "Copado"],
         },
         {
           name: "Blue Shield of California",
@@ -137,6 +154,7 @@ export const resume = {
           end: "2022",
           description:
             "My first project as a developer/admin, managing permission sets, flows, and sharing settings.",
+          tech: ["Permission Sets", "Flow", "Sharing Model"],
         },
       ],
     },
@@ -222,7 +240,7 @@ export const resume = {
       year: "2020",
     },
     {
-      degree: "English, High Intermediate (B2)",
+      degree: "English, Advanced (C1)",
       school: "Anglo Palacio",
       location: "Montevideo, Uruguay",
       year: "2017 – 2020",

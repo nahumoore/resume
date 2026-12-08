@@ -236,6 +236,25 @@ ul.bullets li {
 	margin: 0.2rem 0 0;
 }
 
+.tech-list {
+	list-style: none;
+	margin: 0.45rem 0 0;
+	padding: 0;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.3rem;
+}
+
+.tech-list li {
+	font-size: 0.72rem;
+	color: var(--color-muted);
+	background: #f4f4f4;
+	border: 1px solid var(--color-border);
+	border-radius: 4px;
+	padding: 0.05rem 0.4rem;
+	line-height: 1.5;
+}
+
 .certifications {
 	list-style: none;
 	margin: 0;
@@ -279,6 +298,11 @@ ul.bullets li {
 
 	a {
 		color: var(--color-text);
+	}
+
+	.tech-list li {
+		-webkit-print-color-adjust: exact;
+		print-color-adjust: exact;
 	}
 }
 

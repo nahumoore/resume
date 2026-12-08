@@ -78,6 +78,11 @@ const faviconForDomain = (domain: string) =>
 											<span class="entry-dates">{project.start} – {project.end}</span>
 										</div>
 										<p class="project-description">{project.description}</p>
+										{project.tech && project.tech.length > 0 && (
+											<ul class="tech-list" aria-label="Technologies">
+												{project.tech.map((t) => <li>{t}</li>)}
+											</ul>
+										)}
 									</div>
 								</div>
 							))}
