@@ -1,0 +1,118 @@
+---
+import "../styles/global.css";
+import { resume } from "../data/resume";
+
+const issuerFavicon = (issuer: string) =>
+	`https://www.google.com/s2/favicons?domain=${issuer === "Anthropic" ? "anthropic.com" : "salesforce.com"}&sz=32`;
+
+const domainFavicon = (url: string) =>
+	`https://www.google.com/s2/favicons?domain=${new URL(url).hostname}&sz=32`;
+
+const faviconForDomain = (domain: string) =>
+	`https://www.google.com/s2/favicons?domain=${domain}&sz=32`;
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		<title>{resume.name} · {resume.title}</title>
+		<meta name="description" content={resume.summary.join(" ")} />
+	</head>
+	<body>
+		<main>
+			<header class="resume-header">
+				<img class="avatar" src={resume.photo} alt={resume.name} width="96" height="96" />
+				<div>
+					<h1>{resume.name}</h1>
+					<p class="title">{resume.title}</p>
+					<p class="contact-line">
+						<span>{resume.location}</span>
+						<span>{resume.email}</span>
+					</p>
+					<p class="social-line">
+						{resume.links.map((link) => (
+							<a href={link.url} target="_blank" rel="noopener noreferrer">
+								<img class="social-favicon" src={domainFavicon(link.url)} alt="" width="14" height="14" />
+								{link.label}
+							</a>
+						))}
+					</p>
+				</div>
+			</header>
+
+			<section>
+				<h2>Summary</h2>
+				{resume.summary.map((paragraph) => (
+					<p>{paragraph}</p>
+				))}
+			</section>
+
+			<section>
+				<h2>Experience</h2>
+				{resume.experience.map((job) => (
+					<div class="entry company-entry">
+						<div class="entry-heading">
+							<h3>
+								<img class="company-favicon" src={domainFavicon(job.url)} alt="" width="18" height="18" />
+								<a href={job.url} target="_blank" rel="noopener noreferrer">{job.company}</a>
+								<span class="entry-role"> · {job.role}</span>
+							</h3>
+							<span class="entry-dates">{job.start} – {job.end}</span>
+						</div>
+						<p class="entry-subheading">{job.location}</p>
+						<p class="company-description">{job.description}</p>
+						<div class="projects">
+							{job.projects.map((project) => (
+								<div class="project">
+									<span class="project-marker">
+										{project.domain && (
+											<img class="project-favicon" src={faviconForDomain(project.domain)} alt="" width="14" height="14" />
+										)}
+									</span>
+									<div class="project-body">
+										<div class="project-heading">
+											<h4>{project.name}</h4>
+											<span class="entry-dates">{project.start} – {project.end}</span>
+										</div>
+										<p class="project-description">{project.description}</p>
+									</div>
+								</div>
+							))}
+						</div>
+					</div>
+				))}
+			</section>
+
+			<section>
+				<h2>Certifications</h2>
+				<ul class="certifications">
+					{resume.certifications.map((cert) => (
+						<li>
+							<img class="cert-favicon" src={issuerFavicon(cert.issuer)} alt="" width="16" height="16" />
+							<div>
+								<p class="cert-name">{cert.name}</p>
+								<p class="cert-meta">{cert.issuer} · {cert.year}</p>
+							</div>
+						</li>
+					))}
+				</ul>
+			</section>
+
+			<section>
+				<h2>Education</h2>
+				{resume.education.map((edu) => (
+					<div class="entry">
+						<div class="entry-heading">
+							<h3>{edu.degree}</h3>
+							<span class="entry-dates">{edu.year}</span>
+						</div>
+						<p class="entry-subheading">{edu.school}, {edu.location}</p>
+					</div>
+				))}
+			</section>
+		</main>
+	</body>
+</html>
