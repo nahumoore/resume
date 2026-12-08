@@ -4,7 +4,6 @@ export interface ProjectEntry {
   start: string;
   end: string;
   description: string;
-  inProduction?: boolean;
   tech?: string[];
 }
 
@@ -62,7 +61,7 @@ export const resume = {
       start: "Sep 2024",
       end: "Present",
       description:
-        "Joined as a Senior Salesforce engineer on the innovation team, building AI demos that help sales close new deals. In parallel, staffed on the client engagements below, which called for senior AI expertise.",
+        "Joined as a Senior Salesforce engineer on the innovation team, building AI demos that help sales close new deals. In parallel, staffed on the client engagements below, which called for senior AI expertise. All of them were delivered to production.",
       projects: [
         {
           name: "OpenAI",
@@ -71,7 +70,6 @@ export const resume = {
           end: "Present",
           description:
             "Developer and architect of an AI-powered partner site. Instead of Agentforce, every user search query is answered in real time via the OpenAI API.",
-          inProduction: true,
           tech: ["Experience Cloud", "OpenAI API", "Codex", "Apex", "LWC", "Named Credentials"],
         },
         {
@@ -81,7 +79,6 @@ export const resume = {
           end: "2026",
           description:
             "Built the Service Contract Agent, letting sellers find service contracts through natural language: by expiration, product, serial number, or territory.",
-          inProduction: true,
           tech: ["Agentforce", "Data 360", "Prompt Builder", "Service Cloud", "Apex", "Flow"],
         },
         {
@@ -91,7 +88,6 @@ export const resume = {
           end: "2026",
           description:
             "Built a custom partner site with an Agentforce agent, backed by a custom Data 360 integration to handle the use case's complexity.",
-          inProduction: true,
           tech: ["Agentforce", "Data 360", "Experience Cloud", "LWC", "Apex"],
         },
         {
@@ -101,7 +97,6 @@ export const resume = {
           end: "2026",
           description:
             "Built an account research agent with Agentforce and Data 360 that briefs sales reps ahead of sales calls.",
-          inProduction: true,
           tech: ["Agentforce", "Data 360", "Prompt Builder", "Sales Cloud"],
         },
         {
@@ -111,7 +106,6 @@ export const resume = {
           end: "2026",
           description:
             "Built an opportunity digest agent that summarizes sales reps' opportunities and posts a weekly digest to Slack.",
-          inProduction: true,
           tech: ["Agentforce", "Prompt Builder", "Salesforce for Slack", "Scheduled Flow", "Sales Cloud"],
         },
         {
@@ -121,7 +115,6 @@ export const resume = {
           end: "2026",
           description:
             "Built a knowledge agent for the experience site using messaging sessions, Agentforce, and Data 360.",
-          inProduction: true,
           tech: ["Agentforce", "Data 360", "Messaging for In-App and Web", "Experience Cloud", "Knowledge"],
         },
         {
@@ -151,8 +144,7 @@ export const resume = {
           start: "2022",
           end: "2024",
           description:
-            "Owned the claims health solution end-to-end, from architecture to go-live: design, development, QA, DevOps, and client communication.",
-          inProduction: true,
+            "Owned the claims health solution end-to-end, from architecture to production go-live: design, development, QA, DevOps, and client communication.",
           tech: ["Health Cloud", "OmniStudio", "Apex", "LWC", "Integration Procedures", "Copado"],
         },
         {
